@@ -79,3 +79,33 @@ The `[ds-angular-result-count]` shortcode outputs the result count message after
 | Attribute Name | Description | Default Value | Example |
 | -------------- | ----------- | ------------- | ------- |
 class | Allows for the addition of css classes to the wrapper div of the Program Type filters. | empty | `[ds-angular-result-count class="my-css-class"]` would output `<div class="my-css-class">... result count message ... </div>`.
+
+## Full Example
+
+The following example outputs the angular application in multiple columns. The left column contains the search results and pagination and the right column contains the filters. The search input, result count and pagination appear above and below the columns.
+
+_The following markup is using pseudo-Bootstrap 4 CSS Classes to give a general idea of layout options._
+
+```
+[ds-angular limit="25" update_h1="true" update_title="true"]
+  <div class="container">
+    [ds-angular-search placeholder="Search for a degree..."]
+
+    <div class="col-md-9">
+      [ds-angular-results class="my-2"]
+      [ds-angular-pagination]
+    </div>
+    <div class="col-md-3">
+      <h2>View Degrees By</h2>
+      <div class="card">
+        <h3>Colleges</h3>
+        [ds-angular-colleges]
+      </div>
+      <div class="card">
+        <h3>Program Type</h3>
+        [ds-angular-program-types]
+      </div>
+    </div>
+  </div>
+[/ds-angular]
+```
