@@ -9,8 +9,6 @@ To add the typeahead input to a page, use the `[ucf-degree-search]` shortcode. T
 
 [[Full Shortcode Documentation|Typeahead-Shortcode]]
 
-[Full Shortcode Documentation](Typeahead-Shortcode.md)
-
 ### Angular
 
 The angular application is added using a varierty of shortcodes, depending on the features desired. At a minimum, the `[ds-angular]` must be added to the page with the `[ds-angular-search]` and `[ds-angular-results]` shortcodes nested within it. Like the typeahead shortcode, the shortcode can be added to the page without any additional attributes and defaults set in the [[settings page|Settings]] will be used.
