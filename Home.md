@@ -5,12 +5,14 @@ The typeahead and angular solutions are both added to WordPress pages or posts u
 
 ### Typeahead
 
-To add the typeahead input to a page, use the `[ucf-degree-search]` shortcode. The shortcode can be added without any attributes and will use default settings that are set in the [settings screen](Settings.md).
+To add the typeahead input to a page, use the `[ucf-degree-search]` shortcode. The shortcode can be added without any attributes and will use default settings that are set in the [[settings page|Settings]].
+
+[[Full Shortcode Documentation|Typeahead-Shortcode]]
 
 [Full Shortcode Documentation](Typeahead-Shortcode.md)
 
 ### Angular
 
-The angular application is added using a varierty of shortcodes, depending on the features desired. At a minimum, the `[ds-angular]` must be added to the page with the `[ds-angular-search]` and `[ds-angular-results]` shortcodes nested within it. Like the typeahead shortcode, the shortcode can be added to the page without any additional attributes and defaults set in the [settings screen](Settings.md) will be used.
+The angular application is added using a varierty of shortcodes, depending on the features desired. At a minimum, the `[ds-angular]` must be added to the page with the `[ds-angular-search]` and `[ds-angular-results]` shortcodes nested within it. Like the typeahead shortcode, the shortcode can be added to the page without any additional attributes and defaults set in the [[settings page|Settings]] will be used.
 
-[Full Shortcode Documentation](Angular-Shortcode.md)
+[[Full Shortcode Documentation|Angular-Shortcode]]
