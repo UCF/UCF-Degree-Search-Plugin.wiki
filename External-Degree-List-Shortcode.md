@@ -1,6 +1,6 @@
 ## `[ucf-external-degree-list]`
 
-Displays a basic list of degrees.  Unlike the `[degree-list]` shortcode provided by the [UCF Degree CPT Plugin](https://github.com/UCF/UCF-Degree-CPT-Plugin), this shortcode fetches degrees from a feed URL, meaning that you don't have to have the Degree CPT Plugin installed on your WordPress site.
+Displays a basic list of degrees.  Unlike the `[degree-list]` shortcode provided by the [UCF Degree CPT Plugin](https://github.com/UCF/UCF-Degree-CPT-Plugin), this shortcode fetches degrees from a feed URL, meaning that you don't have to have the Degree CPT Plugin installed on your WordPress site to display degrees.
 
 Degrees are fetched using the feed URL provided in the [["Angular Degree Search Rest API"|Settings]] plugin setting.
 
