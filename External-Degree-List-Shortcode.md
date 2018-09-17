@@ -16,27 +16,27 @@ Degrees are fetched using the feed URL provided in the [["Angular Degree Search 
         <tr>
             <td>program_types</td>
             <td>A comma-separated list of Program Type slugs to filter results by.</td>
-            <td>`null`</td>
+            <td><code>null</code></td>
         </tr>
         <tr>
             <td>colleges</td>
             <td>A comma-separated list of College slugs to filter results by.</td>
-            <td>`null`</td>
+            <td><code>null</code></td>
         </tr>
         <tr>
             <td>sort_by</td>
             <td>TODO</td>
-            <td>`null`</td>
+            <td><code>null</code></td>
         </tr>
         <tr>
             <td>layout</td>
             <td>A layout to display the list of shortcodes with. This plugin comes with one layout out-of-the-box, the 'classic' layout.</td>
-            <td>`"classic"`</td>
+            <td><code>"classic"</code></td>
         </tr>
         <tr>
             <td>limit</td>
             <td>The number of degrees to return. By default, all available degrees matching the provided filtering criteria are returned.</td>
-            <td>`-1`</td>
+            <td><code>-1</code></td>
         </tr>
     </tbody>
 </table>
