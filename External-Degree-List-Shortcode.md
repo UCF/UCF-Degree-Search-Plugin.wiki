@@ -25,7 +25,7 @@ Degrees are fetched using the feed URL provided in the [["Angular Degree Search 
         </tr>
         <tr>
             <td>sort_by</td>
-            <td>TODO</td>
+            <td>Corresponds to the name of a predefined sorting filter, by which results should be sorted/grouped.  A theme or other compatible plugin should register a filter on the <code>ucf_degree_external_list_sort_{$sort_by}</code> hook, where <code>$sort_by</code> refers to the value of this param.<br>If this param is used in this shortcode, but a filter with the given name is not defined, this param will have no effect.</td>
             <td><code>null</code></td>
         </tr>
         <tr>
