@@ -6,7 +6,7 @@ The UCF Degree Search Settings page includes general settings, settings specific
 | ------------ | ------------- | ----------- |
 (Default) Number of Typeahead Results|5|Determines the default number of typeahead results to display if no value is provided to the `ucf-degree-search` shortcode.
 Include Typeahead | true | When checked, the typeahead and bloodhound javascript libraries will automatically be included on pages using the `ucf-degree-search` shortcode.
-Automatically Initialize | true | When checked, the typehead will be initialized on page load. Leave unchecked if overiding certain typeahead settings via your own javascript.
+Automatically Initialize | true | When checked, the typehead will be initialized on page load. Leave unchecked if [overriding certain typeahead settings via your own javascript](Typeahead-Shortcode#custom-initialization).
 Utilize Short Name | true | When checked, the typeahead will use shortnames when displaying subplans (tracks) in the Angular shortcode results. If the post_meta `degree_short_name` is set, this will be displayed. If not, the `post_title` will be displayed.
 Typeahead Form Action | https://www.ucf.edu/degree-search/ | If a URL is provided in this field, the Typeahead input will be wrapped in a form tag. When the user presses return or the submit input is clicked, a GET request will be submitted to the URL provided. This allows for sending users to a separate search page if they do not find the result they're looking for. Can be overridden by the `[ucf-degree-search]` shortcode attribute `form_action`.
 
