@@ -44,4 +44,4 @@ Your typeahead initialization script should initialize `UCFDegreeSearch()` for e
 }(jQuery));
 ```
 
-See [ucf-degree-search.js](https://github.com/UCF/UCF-Degree-Search-Plugin/blob/master/src/js/ucf-degree-search.js) to get an idea of what properties are available for `UCFDegreeSearch` and can be customized.
+See [ucf-degree-search.js](https://github.com/UCF/UCF-Degree-Search-Plugin/blob/master/src/js/ucf-degree-search.js) to get an idea of what properties are available for `UCFDegreeSearch` and can be customized.  `UCFDegreeSearch` uses the corejs-typeahead library; [see their documentation](https://github.com/corejavascript/typeahead.js/#documentation) and [examples](https://typeahead.js.org/examples/) for a better understanding of how the actual typeahead logic works.
