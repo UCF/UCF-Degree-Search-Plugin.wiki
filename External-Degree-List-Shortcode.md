@@ -38,6 +38,31 @@ Degrees are fetched using the feed URL provided in the [["Angular Degree Search 
             <td>The number of degrees to return. By default, all available degrees matching the provided filtering criteria are returned.</td>
             <td><code>-1</code></td>
         </tr>
+        <tr>
+            <td>group_heading</td>
+            <td>Determines the element to use for each group's heading when using the <code>sort_by</code> parameter.</td>
+            <td><code>h3</code></td>
+        </tr>
+        <tr>
+            <td>heading_classes</td>
+            <td>The CSS Classes added to the group headings.</td>
+            <td><code>null</code></td>
+        </tr>
+        <tr>
+            <td>list_classes</td>
+            <td>The CSS Classes added to the unordered list surrounding each group of degrees.</td>
+            <td><code>null</code></td>
+        </tr>
+        <tr>
+            <td>list_item_classes</td>
+            <td>The CSS Classes added to each list item within each list of degrees.</td>
+            <td><code>null</code></td>
+        </tr>
+        <tr>
+            <td>anchor_classes</td>
+            <td>The CSS Classes added to each degree listing anchor element.</td>
+            <td><code>null</code></td>
+        </tr>
     </tbody>
 </table>
 
