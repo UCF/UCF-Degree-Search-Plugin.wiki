@@ -73,3 +73,18 @@ Degrees are fetched using the feed URL provided in the [["Angular Degree Search 
   ```html
   [ucf-external-degree-list program_types="bachelor"]
   ```
+
+### Available Program Types
+
+Listed below are the available program types and their slugs.
+
+* Graduate Program (graduate-program)
+    * Doctorate (doctorate)
+    * Graduate Certificate (graduate-certificate)
+    * Master (master)
+    * Specialist (specialist)
+* Professional Program (professional-program)
+* Undergraduate Program (undergraduate-program)
+    * Bachelor (bachelor)
+    * Minor (minor)
+    * Undergraduate Certificate (undergraduate-certificate)
